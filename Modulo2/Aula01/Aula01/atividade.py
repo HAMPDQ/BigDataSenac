@@ -1,6 +1,6 @@
 import pandas as pd 
 import openpyxl
-
+import matplotlib.pyplot as plt 
 
 """
 Perguntas a serem respondidas
@@ -15,7 +15,7 @@ df_cnpj = pd.read_excel("base_invest.xlsx", sheet_name="Ativo")
 df_part = pd.read_excel("base_invest.xlsx", sheet_name="Participante")
 df_hist = pd.read_excel("base_invest.xlsx", sheet_name="HistoricoPrecos")
 
-### Fazendo analise de transações
+## Fazendo analise de transações
 
 opr = df_tran["operacao"]
 qnt = df_tran["quantidade"]
@@ -32,4 +32,12 @@ print(f"Os valores mínimos e máximos para compras são respectivamete: {min_c}
 
 print(f"Os valores mínimos e máximos para vendas são respectivamete: {min_v} e {max_v}")
 
-
+ 
+# Contar a frequência de cada tipo de operação 
+contagem_operacao = df_tran['operacao'].value_counts() 
+ 
+# Criar um gráfico de barras 
+contagem_operacao.plot(kind='bar', title='Tipos de Operação') 
+ 
+# Mostrar o gráfico 
+plt.show()
