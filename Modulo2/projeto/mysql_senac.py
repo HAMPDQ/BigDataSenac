@@ -21,7 +21,7 @@ def consultar(sql):
 
     return resultados
 
-query =
+# query =
 
 for linha in consultar(query):
     print(linha)
