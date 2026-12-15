@@ -1,10 +1,11 @@
 import mysql.connector
 
+
 def consultar(sql):
     conexao = mysql.connector.connect(
-        host="localhost",
-        user="projeto_user",
-        password="36919961Oi!",
+        host="",
+        user="",
+        password="", #essa senha é referente ao meu computador.
         database="Projeto_senac"
     )
     cursor = conexao.cursor()

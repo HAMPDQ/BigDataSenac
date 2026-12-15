@@ -10,6 +10,8 @@ CREATE TABLE estacoes (
     codnum INT
 );
 
+SELECT * FROM estacoes
+
 CREATE TABLE clima_diario (
     dia DATE PRIMARY KEY,
     chuva_mm DECIMAL(6,1),
@@ -18,6 +20,8 @@ CREATE TABLE clima_diario (
     temp_media DECIMAL(4,1),
     n_estacoes INT
 );
+
+SELECT * FROM clima_diario
 
 CREATE TABLE poluentes (
     objectid INT PRIMARY KEY,
@@ -28,3 +32,9 @@ CREATE TABLE poluentes (
     iqar INT,
     FOREIGN KEY (estacao) REFERENCES estacoes(estacao)
 );
+
+SELECT * FROM poluentes
+
+
+
+
