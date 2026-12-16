@@ -36,6 +36,10 @@ query_estacoes = SELECT * FROM estacoes
 query_clima = SELECT * FROM clima_diario
 query_poluentes = SELECT * FROM poluentes
 
+'''
+irei colocar o código das bases/estações como ligação entre estacoes e poluentes. Depois colocarei o 
+dia/ data como ligação entre clima diário e poluentes
+'''
 
 
 dados_filtrados = consultar(query_estacaos) # <<<< Aqui você chama a função para obter os dados do banco e armazena  o que será convertido em um DataFrame do Pandas. 
