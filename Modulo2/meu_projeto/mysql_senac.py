@@ -5,7 +5,6 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 
-
 def consultar(sql):
     try:
         conexao = mysql.connector.connect(
@@ -47,14 +46,11 @@ df_diario = pd.DataFrame(dados_filtrados, columns=['dia, chuva_mm, temp_min, tem
 dias_array = df_diario("dia").to_numpy()
 
 
-
-
 '''
 irei colocar o código das bases/estações como ligação entre estacoes e poluentes. Depois colocarei o 
 dia/ data como ligação entre clima diário e poluentes
 '''
  
-
 for linha in consulta_estacao():
     print(linha)
 
