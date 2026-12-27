@@ -32,17 +32,31 @@ def consultar(sql):
             conexao.close()
 
 
-query_estacoes = SELECT * FROM estacoes 
+# query_estacoes = SELECT * FROM estacoes 
 query_clima = SELECT * FROM clima_diario
 query_poluentes = SELECT * FROM poluentes
+
+# armazenando querrys e definindo filtros
+
+dados_filtrados = consultar(query_clima) # < armazenei a querry em uma variável para conseguir manipular ela
+
+# transformei a querry clima em um data frame
+df_diario = pd.DataFrame(dados_filtrados, columns=['dia, chuva_mm, temp_min, temp_media, n_estacoes'])
+
+# tranformando o data frame com os dados diarios em um array pegando apenas os dias
+dias_array = df_diario("dia").to_numpy()
+
+
+
 
 '''
 irei colocar o código das bases/estações como ligação entre estacoes e poluentes. Depois colocarei o 
 dia/ data como ligação entre clima diário e poluentes
 '''
+ 
 
-
-dados_filtrados = consultar(query_estacaos) # <<<< Aqui você chama a função para obter os dados do banco e armazena  o que será convertido em um DataFrame do Pandas. 
-
-for linha in consultar():
+for linha in consulta_estacao():
     print(linha)
+
+
+

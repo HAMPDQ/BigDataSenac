@@ -1,8 +1,6 @@
 CREATE DATABASE Projeto_senac;
 USE Projeto_senac;
 
--- DROP TABLE IF EXISTS poluentes;
-
 
 CREATE TABLE estacoes (
     estacao VARCHAR(2) PRIMARY KEY,
