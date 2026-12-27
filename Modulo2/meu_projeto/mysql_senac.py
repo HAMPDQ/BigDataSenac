@@ -22,6 +22,7 @@ def consultar(sql):
         # cursor.close()
         # conexao.close()
         return resultados
+    
     except mysql.connector.Error as erro:
         print(f"Erro ao conectar ao MySQL: {erro}")
         return None
